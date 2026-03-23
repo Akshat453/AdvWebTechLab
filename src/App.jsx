@@ -21,13 +21,13 @@ function App() {
     <BrowserRouter>
       <Header />
       <Routes>
-        {/* <Route path="/" element={<Landing />} />
+        <Route path="/" element={<Landing />} />
         <Route path="/catalog" element={<Catalog />} />
-        <Route path="/feedback" element={<Feedback />} /> */}
+        <Route path="/feedback" element={<Feedback />} />
 
         {/* Forms */}
-        {/* <Route path="/review-form" element={<ReviewForm />} />
-        <Route path="/ref-form" element={<RefForm />} /> */}
+        <Route path="/review-form" element={<ReviewForm />} />
+        <Route path="/ref-form" element={<RefForm />} />
 
         {/* ✅ NEW HOOK ROUTES */}
         <Route path="/reducer" element={<ReducerDemo />} />
